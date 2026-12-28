@@ -1,0 +1,8 @@
+lay/
+*.wav
+Thumb_*.jpg
+v?.json
+st*.png
+__pycache__/
+tmp_*
+stories/**/*.mp4

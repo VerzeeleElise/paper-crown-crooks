@@ -1,0 +1,201 @@
+{
+ "say": {
+  "Poyais": "pɔɪˈeɪz"
+ },
+ "parts": {
+  "1": [
+   [
+    "This man sold an entire country.",
+    0.3
+   ],
+   [
+    "One problem: it didn't exist.",
+    0.55
+   ],
+   [
+    "London, 1821.",
+    0.25
+   ],
+   [
+    "Gregor MacGregor, a Scottish soldier, comes home with a new title.",
+    0.3
+   ],
+   [
+    "He is now the prince of Poyais: a rich little nation in Central America.",
+    0.45
+   ],
+   [
+    "He has a map.",
+    0.2
+   ],
+   [
+    "He has a guidebook, more than three hundred and fifty pages long.",
+    0.25
+   ],
+   [
+    "He even has a picture of the capital city.",
+    0.4
+   ],
+   [
+    "And he has money.",
+    0.2
+   ],
+   [
+    "Poyais dollars, which he printed himself.",
+    0.45
+   ],
+   [
+    "People believe him.",
+    0.2
+   ],
+   [
+    "They hand over their savings for land.",
+    0.25
+   ],
+   [
+    "They swap real British pounds for his paper.",
+    0.45
+   ],
+   [
+    "Then seventy of them board a ship, to start a new life.",
+    0.4
+   ],
+   [
+    "Nobody has told them what's waiting on the beach.",
+    1.6
+   ]
+  ],
+  "2": [
+   [
+    "Seventy people sailed to a country that didn't exist.",
+    0.3
+   ],
+   [
+    "This is the day they arrived.",
+    0.45
+   ],
+   [
+    "They expected a capital city.",
+    0.35
+   ],
+   [
+    "They found jungle.",
+    0.55
+   ],
+   [
+    "No streets.",
+    0.15
+   ],
+   [
+    "No houses.",
+    0.15
+   ],
+   [
+    "No bank to take their Poyais dollars.",
+    0.45
+   ],
+   [
+    "Surely there was a mistake? So they waited for help.",
+    0.45
+   ],
+   [
+    "Then, in March, a ship appeared.",
+    0.35
+   ],
+   [
+    "But it wasn't a rescue.",
+    0.3
+   ],
+   [
+    "It was almost two hundred more settlers, holding the same guidebook.",
+    0.5
+   ],
+   [
+    "Then came the fever.",
+    0.55
+   ],
+   [
+    "A passing ship finally carried them to Belize.",
+    0.4
+   ],
+   [
+    "But of about 250 settlers, fewer than fifty ever saw Britain again.",
+    0.55
+   ],
+   [
+    "And when they got home, some of them did something nobody expected.",
+    1.6
+   ]
+  ],
+  "3": [
+   [
+    "He sent them to a fake country. Most of them died.",
+    0.35
+   ],
+   [
+    "So why did some survivors defend him?",
+    0.5
+   ],
+   [
+    "Back in Britain, the newspapers called it a fraud.",
+    0.35
+   ],
+   [
+    "But some survivors said the prince was innocent.",
+    0.25
+   ],
+   [
+    "They blamed the people who worked for him.",
+    0.45
+   ],
+   [
+    "By then, MacGregor was gone.",
+    0.35
+   ],
+   [
+    "He was in Paris, selling Poyais again.",
+    0.45
+   ],
+   [
+    "This time, he was arrested and put on trial.",
+    0.35
+   ],
+   [
+    "The verdict?",
+    0.5
+   ],
+   [
+    "Not guilty.",
+    0.6
+   ],
+   [
+    "He kept trying to sell Poyais for years.",
+    0.4
+   ],
+   [
+    "Then he moved to Venezuela, where he had once fought for independence.",
+    0.3
+   ],
+   [
+    "They gave him a general's pension.",
+    0.45
+   ],
+   [
+    "When he died, he was buried in a cathedral, with full military honours.",
+    0.55
+   ],
+   [
+    "The country was fake.",
+    0.3
+   ],
+   [
+    "The crown was paper.",
+    0.3
+   ],
+   [
+    "The funeral was real.",
+    1.6
+   ]
+  ]
+ }
+}
