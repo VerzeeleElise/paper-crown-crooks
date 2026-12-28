@@ -28,3 +28,4 @@ Chromium is needed for the drawings (playwright). The voice model downloads itse
 - Title: `<Hook title> (Part N)`. Description: 2-3 sentences, next part teaser, `Voice-over made with AI.`, `#history #truestory #shorts`.
 - Category 27, language en, not made for kids, notify_subscribers false on upload.
 - One part per day at 17:00 Europe/Brussels, the first free day after the last planned video.
+- Zapier's free plan allows 5 YouTube uploads per rolling 24 hours ("throttled without retry" means that limit). One story is 3 uploads, so never upload two stories within 24 hours. If a part cannot go up, put it with all its details under "Nog te uploaden" in `stories.md`; the next run uploads it first. `publish.sh` replaces the media branch: only run it for a new story when that list is empty.
