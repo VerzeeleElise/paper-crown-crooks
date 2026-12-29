@@ -11,12 +11,7 @@ Nieuwe verhalen onderaan toevoegen. Nooit een persoon twee keer gebruiken.
 
 Haal een regel hier weg zodra de video op het kanaal staat.
 
-- **002-caraboo, part 3**, online op 2 jan 2027 17:00 (publish_at 2027-01-02T17:00:00+01:00)
-  - Titel: Who Was the Fake Princess Really? (Part 3)
-  - Beschrijving: One woman in Bristol knew the truth about Princess Caraboo. What happened after she told it surprised everyone. / The final part of the Caraboo story. Subscribe for the next crook. / Voice-over made with AI. / #history #truestory #shorts
-  - Tags: history, true stories, con artists, impostors, Princess Caraboo, fake princess, Mary Baker, animated history
-  - Video: https://raw.githubusercontent.com/VerzeeleElise/paper-crown-crooks/1f27a149ac7a8fcd80095a3a51e10a830e87f97a/002-caraboo/Part_3.mp4
-  - Thumbnail: https://raw.githubusercontent.com/VerzeeleElise/paper-crown-crooks/1f27a149ac7a8fcd80095a3a51e10a830e87f97a/002-caraboo/Thumb_3.jpg
+(niets)
 
 ## Ideeën (eerst feiten controleren)
 
