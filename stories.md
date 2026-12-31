@@ -6,6 +6,7 @@ Nieuwe verhalen onderaan toevoegen. Nooit een persoon twee keer gebruiken.
 |---|---|---|---|---|---|
 | 1 | 001-poyais | Gregor MacGregor | He Sold a Fake Country | teal | 28, 29, 30 dec 2026 |
 | 2 | 002-caraboo | Mary Baker (Princess Caraboo) | The Princess Who Never Was | red | 31 dec 2026, 1 en 2 jan 2027 |
+| 3 | 003-koepenick | Wilhelm Voigt (Captain of Köpenick) | The Shoemaker Who Arrested a Mayor | gold | 3, 4, 5 jan 2027 |
 
 ## Nog te uploaden
 
@@ -15,7 +16,6 @@ Haal een regel hier weg zodra de video op het kanaal staat.
 
 ## Ideeën (eerst feiten controleren)
 
-- Wilhelm Voigt, the Captain of Köpenick
 - Victor Lustig, sold the Eiffel Tower
 - Han van Meegeren, fake Vermeer
 - Ferdinand Demara, the Great Impostor
